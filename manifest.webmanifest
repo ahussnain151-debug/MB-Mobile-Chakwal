@@ -1,0 +1,9 @@
+{
+  "name": "M.B Mobile Shop Manager",
+  "short_name": "M.B Mobile",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#172554",
+  "icons": []
+}
